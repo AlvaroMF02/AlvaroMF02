@@ -72,10 +72,6 @@ class AlvaroMartinez:
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Streamlit-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Plotly-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GeoPandas-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MLOps-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Power%20BI-111827?style=for-the-badge&logo=powerbi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NumPy-111827?style=for-the-badge"/>
