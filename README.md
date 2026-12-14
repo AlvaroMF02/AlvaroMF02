@@ -72,7 +72,10 @@ class AlvaroMartinez:
 </p>
 
 <p align="center">
-
+<img src="https://img.shields.io/badge/Streamlit-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Plotly-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GeoPandas-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MLOps-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Power%20BI-111827?style=for-the-badge&logo=powerbi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NumPy-111827?style=for-the-badge"/>
@@ -240,7 +243,7 @@ Python · Scikit-learn · XGBoost · Pandas · Machine Learning
 
 # Education
 
-**Máster en Data Analysis e IA**
+**Máster en Data Science e IA**
 Evolve · 2026
 
 **Especialización en Inteligencia Artificial y Big Data**
@@ -255,7 +258,7 @@ IES Mar de Alborán · 2024
 
 <p align="center">
 
-<a href="mailto:alvaromarflo@gamil.com">
+<a href="mailto:alvaromarflo@gmail.com">
   <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
