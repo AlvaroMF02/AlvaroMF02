@@ -89,6 +89,36 @@ class AlvaroMartinez:
 # Featured Projects
 
 <table>
+
+<tr>
+
+<td colspan="2">
+
+## 🗺️ EquiMap — Trabajo de Fin de Máster
+
+<a href="https://github.com/AlvaroMF02/Equimap">
+  <img src="assets/equimap.png" width="100%" alt="EquiMap Dashboard"/>
+</a>
+
+Observatorio interactivo de los hechos de odio registrados en España relacionados con la orientación sexual y la identidad de género.
+
+El proyecto integra datos de fuentes oficiales, un pipeline reproducible con arquitectura Raw, Silver y Gold, análisis exploratorio, visualizaciones geoespaciales y modelos predictivos.
+
+Incluye una aplicación desarrollada en Streamlit para consultar la evolución histórica entre 2014 y 2025, comparar territorios y visualizar estimaciones experimentales para 2026.
+
+**Tech Stack**
+Python · Pandas · Streamlit · Plotly · GeoPandas · Scikit-learn · ETL · MLOps
+
+<br>
+
+<a href="https://github.com/AlvaroMF02/Equimap">
+  <img src="https://img.shields.io/badge/View_Project-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
 <tr>
 
 <td width="50%">
